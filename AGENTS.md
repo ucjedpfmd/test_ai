@@ -14,15 +14,16 @@ This is a **Unity C# project** (Unity 2022.3.62f3c1 — Unity China variant) con
 - **Git LFS**: Pre-installed; all LFS objects are tracked. Run `git lfs pull` after cloning.
 - **Xvfb**: Available for headless Unity operations (`Xvfb :99 -screen 0 1920x1080x24 &`).
 
-### Unity License (Blocking Requirement)
+### Unity License (Required for Editor Operations)
 
-Unity Editor requires an activated license. The license file is stored at `~/.local/share/unity3d/Unity/Unity_lic.ulf`. To activate:
+Unity Editor requires an activated license for any operation (open project, compile, build, run). Without it, only standalone C# compilation via .NET SDK is possible. The license file path is `~/.local/share/unity3d/Unity/Unity_lic.ulf`.
 
-1. Launch Unity Hub on the Desktop (`DISPLAY=:1 unityhub &`)
-2. Sign in with a Unity account and activate a Personal or Pro license
-3. Once activated, the editor can be used in batch mode
+**Activation options:**
+1. **Desktop login**: Launch Unity Hub (`DISPLAY=:1 unityhub &`), sign in, activate Personal or Pro license.
+2. **Secret**: Provide `UNITY_LICENSE` secret with the ULF file content. The update script will auto-write it to the license path.
+3. **Serial**: Use `UNITY_SERIAL`, `UNITY_EMAIL`, `UNITY_PASSWORD` env vars with `/opt/unity/Editor/Unity -batchmode -nographics -quit -serial $UNITY_SERIAL -username $UNITY_EMAIL -password $UNITY_PASSWORD`.
 
-Alternatively, provide a `UNITY_LICENSE` secret containing the ULF file content, which will be written to the license path.
+Without a license, the "hello world" verification is limited to C# compilation against Unity assemblies (see section below).
 
 ### C# Compilation (without Unity license)
 
