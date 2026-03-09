@@ -1,0 +1,63 @@
+# ---> Lua
+# Compiled Lua sources
+luac.out
+
+# Precompiled Headers
+*.gch
+*.pch
+
+# Libraries
+#*.lib
+#*.a
+*.la
+*.lo
+*.def
+*.exp
+
+# ---> Vim
+[._]*.s[a-w][a-z]
+[._]s[a-w][a-z]
+*.un~
+Session.vim
+.netrwhist
+*~
+
+# ----> MacOS
+*.DS_Store
+
+# ----> VSCode
+.vscode
+/Assets/BundleResource/Scripts/Lua/.vscode
+
+# ----> XMind
+*.xmind
+
+# ----> Excel
+~$*.xlsx
+
+# ----> VSCode
+*.vs
+*.vsconfig
+
+# ----> idea
+/.idea
+
+# ----> Unity
+/UserSettings
+/Library
+/Temp
+/Assets/StreamingAssets
+/.vs
+/obj
+/Logs
+/user.keystore
+/Assets/LuaBundle
+/Assets/CfgBundle
+/_output_
+*.csproj
+*.sln
+
+
+
+/Assets/Scripts/Lua/.idea
+/Assets/1Art
